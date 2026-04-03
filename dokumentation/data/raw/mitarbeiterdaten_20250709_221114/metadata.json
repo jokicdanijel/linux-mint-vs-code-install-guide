@@ -1,0 +1,14 @@
+{
+  "id": "mitarbeiterdaten_20250709_221114",
+  "name": "mitarbeiterdaten",
+  "description": "Beispiel: Mitarbeiterdaten für Testzwecke",
+  "data_type": "csv",
+  "tags": [
+    "mitarbeiter,test,beispiel"
+  ],
+  "source_path": "test_data.csv",
+  "target_path": "/home/danijel-jd/Dokumente/Workspace/Projekte/projekt_1_hyperdashboard/data/raw/mitarbeiterdaten_20250709_221114",
+  "added_date": "2025-07-09T22:11:14.670413",
+  "file_count": 1,
+  "size_bytes": 340
+}

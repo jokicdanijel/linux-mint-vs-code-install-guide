@@ -1,0 +1,18 @@
+from fastapi import FastAPI
+from pydantic import BaseModel
+import os
+
+app = FastAPI()
+
+class FileCreateRequest(BaseModel):
+    filename: str
+    content: str
+
+@app.post("/create-file/")
+async def create_file(req: FileCreateRequest):
+    safe_filename = os.path.basename(req.filename)
+    file_path = os.path.join("generated_files", safe_filename)
+    os.makedirs("generated_files", exist_ok=True)
+    with open(file_path, "w", encoding="utf-8") as f:
+        f.write(req.content)
+    return {"status": "success", "file": file_path}

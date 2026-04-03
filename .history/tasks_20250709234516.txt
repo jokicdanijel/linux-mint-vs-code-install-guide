@@ -1,0 +1,17 @@
+Backend-Features testen
+Beispiel-Datensatz validieren
+Neue UI-Funktionen testen
+UX-Feedback erfassen
+Automatisierte Tests ausführen
+Build-Prozess und Deploy
+Testergebnisse dokumentieren
+Changelog und Funktionsdoku aktualisieren
+Beispiel-Datensatz dokumentieren
+README/API-Specs prüfen
+Offene Aufgaben/Backlog pflegen
+Nächste Entwicklungsschwerpunkte definieren
+Sprint-Review/Workshop vorbereiten
+Code-Analyse & Linting
+Security-Check
+Review der letzten Commits
+Automatische Doku-Generierung

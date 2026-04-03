@@ -1,0 +1,9 @@
+import requests
+
+data = {
+    "filename": "meintext.txt",
+    "content": "Hallo, das ist ein Test!"
+}
+
+response = requests.post("http://localhost:50001/create-file/", json=data)
+print(response.json())

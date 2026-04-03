@@ -1,0 +1,1 @@
+dokumentation/memory/entries/prompt_chatbot_steuermodul_<timestamp>.md
