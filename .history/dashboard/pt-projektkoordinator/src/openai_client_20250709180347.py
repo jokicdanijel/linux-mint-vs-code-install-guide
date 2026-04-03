@@ -1,0 +1,20 @@
+import os
+import openai
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY") or "DEIN_OPENAI_API_KEY_HIER"
+
+client = openai.OpenAI(api_key=OPENAI_API_KEY)
+
+def run_gpt(prompt, model="gpt-4.1-nano-2025-04-14", max_tokens=256):
+    response = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=max_tokens,
+        temperature=0.3
+    )
+    return response.choices[0].message.content
+
+if __name__ == "__main__":
+    prompt = "Was ist das Hyperdashboard?"
+    antwort = run_gpt(prompt)
+    print(antwort)

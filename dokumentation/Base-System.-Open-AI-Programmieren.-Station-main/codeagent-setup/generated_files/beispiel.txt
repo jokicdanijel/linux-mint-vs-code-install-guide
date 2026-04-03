@@ -1,0 +1,3 @@
+Schreibe ein Python-Programm, das "Hallo Welt!" ausgibt.
+
+print("Hallo Welt!")

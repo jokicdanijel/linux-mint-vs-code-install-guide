@@ -1,0 +1,49 @@
+[
+    {
+        "description": "should contain excluded_patterns as an array",
+        "test": "typeof config.excluded_patterns === 'object' && Array.isArray(config.excluded_patterns)"
+    },
+    {
+        "description": "should exclude common directories like node_modules, .git, and .snapshots",
+        "test": "['node_modules', '.git', '.snapshots'].every(p => config.excluded_patterns.includes(p))"
+    },
+    {
+        "description": "should exclude file extensions like .log, .tmp, .jpg, .png, .mp4, .zip, .exe",
+        "test": "['*.log', '*.tmp', '*.jpg', '*.png', '*.mp4', '*.zip', '*.exe'].every(p => config.excluded_patterns.includes(p))"
+    },
+    {
+        "description": "should have a default object with required keys",
+        "test": "typeof config.default === 'object' && ['default_prompt', 'default_include_all_files', 'default_include_entire_project_structure'].every(k => k in config.default)"
+    },
+    {
+        "description": "should set default_include_all_files to false",
+        "test": "config.default.default_include_all_files === false"
+    },
+    {
+        "description": "should set default_include_entire_project_structure to true",
+        "test": "config.default.default_include_entire_project_structure === true"
+    },
+    {
+        "description": "should contain included_patterns as an array",
+        "test": "typeof config.included_patterns === 'object' && Array.isArray(config.included_patterns)"
+    },
+    {
+        "description": "should include common config files like package.json, requirements.txt, Makefile",
+        "test": "['package.json', 'requirements.txt', 'Makefile'].every(p => config.included_patterns.includes(p))"
+    },
+    {
+        "description": "should not include excluded_patterns in included_patterns",
+        "test": "config.included_patterns.every(p => !config.excluded_patterns.includes(p))"
+    }
+]
+
+[]
+{
+    "description": "should have a valid config structure",
+    "test": "typeof config === 'object' && config !== null && 'excluded_patterns' in config && 'default' in config && 'included_patterns' in config"
+}
+
+{
+    "description": "should have a valid config object",
+    "test": "typeof config === 'object' && config !== null"
+}
