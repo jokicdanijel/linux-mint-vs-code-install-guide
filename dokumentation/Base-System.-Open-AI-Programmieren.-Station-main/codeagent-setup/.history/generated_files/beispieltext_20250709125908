@@ -1,0 +1,5 @@
+Schreibe ein Python-Programm, das die aktuelle Uhrzeit ausgibt.
+import datetime
+
+jetzt = datetime.datetime.now()
+print("Aktuelle Uhrzeit:", jetzt.strftime("%H:%M:%S"))

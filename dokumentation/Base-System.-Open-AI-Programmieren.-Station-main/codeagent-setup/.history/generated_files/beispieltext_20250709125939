@@ -1,0 +1,12 @@
+Schreibe ein Python-Programm, das die aktuelle Uhrzeit ausgibt.
+import datetime
+
+jetzt = datetime.datetime.now()
+print("Aktuelle Uhrzeit:", jetzt.strftime("%H:%M:%S"))
+# Dieses Skript gibt die aktuelle Uhrzeit im Format HH:MM:SS aus.
+# Es verwendet das datetime-Modul, um die aktuelle Zeit zu ermitteln und formatiert
+# sie als lesbare Zeichenkette. Das Skript kann in verschiedenen Anwendungen verwendet
+# werden, die eine Zeitstempel-Funktionalität benötigen, z.B. in Log
+# Dateien oder Benutzeroberflächen.
+# Es ist einfach und effizient, um die aktuelle Uhrzeit zu erhalten.
+# Hinweis: Dieses Skript ist für Python 3.x geschrieben und sollte in jeder

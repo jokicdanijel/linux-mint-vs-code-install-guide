@@ -1,0 +1,6 @@
+Schreibe ein Python-Programm, das die Zahlen von 1 bis 5 ausgibt.
+
+# filepath: generated_files/meintext.py
+for i in range(1, 6):
+    print(i)
+    

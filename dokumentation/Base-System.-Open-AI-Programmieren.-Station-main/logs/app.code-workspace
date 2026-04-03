@@ -1,0 +1,47 @@
+{
+	"folders": [
+		{
+			"name": "app",
+			"path": "../app"
+		},
+		{
+			"name": "components",
+			"path": "../components"
+		},
+		{
+			"name": "config",
+			"path": "../config"
+		},
+		{
+			"name": "dashboards",
+			"path": "../dashboards"
+		},
+		{
+			"name": "lib",
+			"path": "../lib"
+		},
+		{
+			"name": "logs",
+			"path": "."
+		},
+		{
+			"name": "public",
+			"path": "../public"
+		},
+		{
+			"name": "stores",
+			"path": "../stores"
+		},
+		{
+			"name": ".history",
+			"path": "../.history"
+		},
+		{
+			"name": ".snapshots",
+			"path": "../.snapshots"
+		}
+	],
+	"settings": {
+		"vscode-corda.isCordaProject": false
+	}
+}
