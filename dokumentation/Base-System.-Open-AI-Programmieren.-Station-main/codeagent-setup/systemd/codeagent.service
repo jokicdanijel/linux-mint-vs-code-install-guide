@@ -1,0 +1,12 @@
+[Unit]
+Description=CodeAgent 6.0 Service
+After=network.target
+
+[Service]
+User=your_username
+WorkingDirectory=/path/to/codeagent-setup
+ExecStart=/path/to/codeagent-setup/venv/bin/python /path/to/codeagent-setup/src/scripts/setup_codeagent.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
